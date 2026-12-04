@@ -1,0 +1,505 @@
+review_id,theme,sub_theme,sentiment
+VAL-00001,Delivery,Delivery Time,negative
+VAL-00001,Order Accuracy,Missing Items,negative
+VAL-00001,App Experience,Usability,negative
+VAL-00002,Food Quality,Taste,positive
+VAL-00002,App Experience,Usability,positive
+VAL-00003,App Experience,Usability,negative
+VAL-00003,Customer Support,Refunds,negative
+VAL-00004,Customer Support,Refunds,negative
+VAL-00005,Order Accuracy,Missing Items,negative
+VAL-00005,Customer Support,Refunds,negative
+VAL-00006,General Feedback,Overall Experience,negative
+VAL-00007,Order Accuracy,Missing Items,positive
+VAL-00008,Delivery,Delivery Time,positive
+VAL-00008,App Experience,Usability,positive
+VAL-00009,General Feedback,Overall Experience,neutral
+VAL-00010,Order Accuracy,Missing Items,positive
+VAL-00010,App Experience,Usability,positive
+VAL-00011,General Feedback,Overall Experience,negative
+VAL-00012,App Experience,Usability,negative
+VAL-00013,General Feedback,Overall Experience,negative
+VAL-00014,Delivery,Delivery Time,negative
+VAL-00014,Order Accuracy,Missing Items,negative
+VAL-00014,Customer Support,Refunds,negative
+VAL-00015,Delivery,Delivery Time,negative
+VAL-00015,Order Accuracy,Missing Items,negative
+VAL-00016,NONE,NONE,neutral
+VAL-00017,General Feedback,Overall Experience,negative
+VAL-00018,Customer Support,Refunds,negative
+VAL-00019,Order Accuracy,Missing Items,negative
+VAL-00020,General Feedback,Overall Experience,negative
+VAL-00021,App Experience,Usability,neutral
+VAL-00021,Customer Support,Refunds,neutral
+VAL-00022,Food Quality,Taste,negative
+VAL-00023,Delivery,Delivery Time,negative
+VAL-00024,Delivery,Delivery Time,negative
+VAL-00024,Order Accuracy,Missing Items,negative
+VAL-00025,General Feedback,Overall Experience,negative
+VAL-00026,Delivery,Delivery Time,neutral
+VAL-00026,Order Accuracy,Missing Items,neutral
+VAL-00026,App Experience,Usability,neutral
+VAL-00027,Delivery,Delivery Time,negative
+VAL-00028,Order Accuracy,Missing Items,negative
+VAL-00029,Order Accuracy,Missing Items,positive
+VAL-00030,Delivery,Delivery Time,negative
+VAL-00030,App Experience,Usability,negative
+VAL-00031,General Feedback,Overall Experience,positive
+VAL-00032,Delivery,Delivery Time,negative
+VAL-00032,Food Quality,Taste,negative
+VAL-00032,Order Accuracy,Missing Items,negative
+VAL-00032,Customer Support,Refunds,negative
+VAL-00033,Delivery,Delivery Time,positive
+VAL-00033,Food Quality,Taste,positive
+VAL-00033,Order Accuracy,Missing Items,positive
+VAL-00033,App Experience,Usability,positive
+VAL-00034,Delivery,Delivery Time,negative
+VAL-00035,Delivery,Delivery Time,negative
+VAL-00036,Delivery,Delivery Time,positive
+VAL-00036,App Experience,Usability,positive
+VAL-00037,Order Accuracy,Missing Items,negative
+VAL-00037,App Experience,Usability,negative
+VAL-00038,Customer Support,Refunds,negative
+VAL-00039,Delivery,Delivery Time,positive
+VAL-00039,Customer Support,Refunds,positive
+VAL-00040,Order Accuracy,Missing Items,negative
+VAL-00040,App Experience,Usability,negative
+VAL-00041,App Experience,Usability,neutral
+VAL-00042,Delivery,Delivery Time,neutral
+VAL-00042,App Experience,Usability,neutral
+VAL-00043,Delivery,Delivery Time,positive
+VAL-00043,Order Accuracy,Missing Items,positive
+VAL-00044,App Experience,Usability,neutral
+VAL-00045,General Feedback,Overall Experience,negative
+VAL-00046,App Experience,Usability,negative
+VAL-00047,Order Accuracy,Missing Items,negative
+VAL-00047,App Experience,Usability,negative
+VAL-00048,NONE,NONE,neutral
+VAL-00049,Delivery,Delivery Time,neutral
+VAL-00049,Order Accuracy,Missing Items,neutral
+VAL-00049,App Experience,Usability,neutral
+VAL-00050,Customer Support,Refunds,negative
+VAL-00051,Delivery,Delivery Time,negative
+VAL-00051,Order Accuracy,Missing Items,negative
+VAL-00052,Order Accuracy,Missing Items,positive
+VAL-00053,Food Quality,Taste,negative
+VAL-00053,Order Accuracy,Missing Items,negative
+VAL-00054,NONE,NONE,neutral
+VAL-00055,Delivery,Delivery Time,negative
+VAL-00055,Order Accuracy,Missing Items,negative
+VAL-00056,Order Accuracy,Missing Items,negative
+VAL-00056,App Experience,Usability,negative
+VAL-00057,Order Accuracy,Missing Items,negative
+VAL-00057,Customer Support,Refunds,negative
+VAL-00058,Food Quality,Taste,negative
+VAL-00058,Order Accuracy,Missing Items,negative
+VAL-00059,Order Accuracy,Missing Items,negative
+VAL-00059,App Experience,Usability,negative
+VAL-00059,Customer Support,Refunds,negative
+VAL-00060,Order Accuracy,Missing Items,negative
+VAL-00061,Delivery,Delivery Time,positive
+VAL-00061,App Experience,Usability,positive
+VAL-00062,Order Accuracy,Missing Items,negative
+VAL-00062,App Experience,Usability,negative
+VAL-00063,Order Accuracy,Missing Items,negative
+VAL-00064,NONE,NONE,neutral
+VAL-00065,App Experience,Usability,negative
+VAL-00066,General Feedback,Overall Experience,negative
+VAL-00067,General Feedback,Overall Experience,positive
+VAL-00068,App Experience,Usability,positive
+VAL-00069,Delivery,Delivery Time,neutral
+VAL-00069,Order Accuracy,Missing Items,neutral
+VAL-00069,Customer Support,Refunds,neutral
+VAL-00070,General Feedback,Overall Experience,positive
+VAL-00071,Delivery,Delivery Time,positive
+VAL-00071,Order Accuracy,Missing Items,positive
+VAL-00072,Order Accuracy,Missing Items,negative
+VAL-00072,App Experience,Usability,negative
+VAL-00072,Customer Support,Refunds,negative
+VAL-00073,Delivery,Delivery Time,negative
+VAL-00073,App Experience,Usability,negative
+VAL-00074,Food Quality,Taste,negative
+VAL-00074,App Experience,Usability,negative
+VAL-00075,General Feedback,Overall Experience,negative
+VAL-00076,Order Accuracy,Missing Items,positive
+VAL-00076,App Experience,Usability,positive
+VAL-00076,Customer Support,Refunds,positive
+VAL-00077,General Feedback,Overall Experience,neutral
+VAL-00078,Delivery,Delivery Time,negative
+VAL-00078,App Experience,Usability,negative
+VAL-00079,General Feedback,Overall Experience,positive
+VAL-00080,Food Quality,Taste,negative
+VAL-00081,Delivery,Delivery Time,negative
+VAL-00081,Order Accuracy,Missing Items,negative
+VAL-00081,App Experience,Usability,negative
+VAL-00081,Customer Support,Refunds,negative
+VAL-00082,General Feedback,Overall Experience,neutral
+VAL-00083,Food Quality,Taste,negative
+VAL-00083,Order Accuracy,Missing Items,negative
+VAL-00083,App Experience,Usability,negative
+VAL-00084,General Feedback,Overall Experience,negative
+VAL-00085,Order Accuracy,Missing Items,negative
+VAL-00085,Customer Support,Refunds,negative
+VAL-00086,Delivery,Delivery Time,negative
+VAL-00086,Food Quality,Taste,negative
+VAL-00086,Order Accuracy,Missing Items,negative
+VAL-00087,Order Accuracy,Missing Items,positive
+VAL-00088,Order Accuracy,Missing Items,negative
+VAL-00089,Delivery,Delivery Time,positive
+VAL-00089,Order Accuracy,Missing Items,positive
+VAL-00089,App Experience,Usability,positive
+VAL-00090,Order Accuracy,Missing Items,positive
+VAL-00091,Delivery,Delivery Time,negative
+VAL-00091,Order Accuracy,Missing Items,negative
+VAL-00091,App Experience,Usability,negative
+VAL-00092,General Feedback,Overall Experience,negative
+VAL-00093,General Feedback,Overall Experience,positive
+VAL-00094,Delivery,Delivery Time,positive
+VAL-00094,App Experience,Usability,positive
+VAL-00095,Order Accuracy,Missing Items,positive
+VAL-00096,Food Quality,Taste,negative
+VAL-00096,Order Accuracy,Missing Items,negative
+VAL-00097,Delivery,Delivery Time,neutral
+VAL-00097,Order Accuracy,Missing Items,neutral
+VAL-00098,Delivery,Delivery Time,negative
+VAL-00098,Order Accuracy,Missing Items,negative
+VAL-00098,Customer Support,Refunds,negative
+VAL-00099,Delivery,Delivery Time,neutral
+VAL-00099,Order Accuracy,Missing Items,neutral
+VAL-00100,Order Accuracy,Missing Items,positive
+VAL-00101,Order Accuracy,Missing Items,negative
+VAL-00102,Order Accuracy,Missing Items,negative
+VAL-00103,Delivery,Delivery Time,negative
+VAL-00103,App Experience,Usability,negative
+VAL-00104,General Feedback,Overall Experience,negative
+VAL-00105,Order Accuracy,Missing Items,negative
+VAL-00105,App Experience,Usability,negative
+VAL-00106,Delivery,Delivery Time,negative
+VAL-00106,App Experience,Usability,negative
+VAL-00107,Order Accuracy,Missing Items,negative
+VAL-00108,NONE,NONE,neutral
+VAL-00109,Delivery,Delivery Time,negative
+VAL-00109,Order Accuracy,Missing Items,negative
+VAL-00109,App Experience,Usability,negative
+VAL-00110,Delivery,Delivery Time,negative
+VAL-00110,Order Accuracy,Missing Items,negative
+VAL-00110,App Experience,Usability,negative
+VAL-00111,Order Accuracy,Missing Items,negative
+VAL-00111,Customer Support,Refunds,negative
+VAL-00112,Delivery,Delivery Time,negative
+VAL-00112,Food Quality,Taste,negative
+VAL-00112,Order Accuracy,Missing Items,negative
+VAL-00112,Customer Support,Refunds,negative
+VAL-00113,Delivery,Delivery Time,neutral
+VAL-00113,Order Accuracy,Missing Items,neutral
+VAL-00113,Customer Support,Refunds,neutral
+VAL-00114,Delivery,Delivery Time,neutral
+VAL-00114,Order Accuracy,Missing Items,neutral
+VAL-00115,App Experience,Usability,negative
+VAL-00116,Food Quality,Taste,negative
+VAL-00116,Customer Support,Refunds,negative
+VAL-00117,Order Accuracy,Missing Items,positive
+VAL-00117,Customer Support,Refunds,positive
+VAL-00118,App Experience,Usability,positive
+VAL-00119,Delivery,Delivery Time,positive
+VAL-00119,App Experience,Usability,positive
+VAL-00120,Delivery,Delivery Time,negative
+VAL-00121,Delivery,Delivery Time,negative
+VAL-00121,Order Accuracy,Missing Items,negative
+VAL-00122,Customer Support,Refunds,negative
+VAL-00123,Order Accuracy,Missing Items,negative
+VAL-00123,App Experience,Usability,negative
+VAL-00124,General Feedback,Overall Experience,negative
+VAL-00125,Delivery,Delivery Time,negative
+VAL-00125,Order Accuracy,Missing Items,negative
+VAL-00126,Delivery,Delivery Time,positive
+VAL-00126,Customer Support,Refunds,positive
+VAL-00127,Order Accuracy,Missing Items,positive
+VAL-00128,Order Accuracy,Missing Items,positive
+VAL-00128,App Experience,Usability,positive
+VAL-00129,Order Accuracy,Missing Items,negative
+VAL-00130,Order Accuracy,Missing Items,negative
+VAL-00130,Customer Support,Refunds,negative
+VAL-00131,Order Accuracy,Missing Items,negative
+VAL-00132,Delivery,Delivery Time,negative
+VAL-00132,Order Accuracy,Missing Items,negative
+VAL-00133,Delivery,Delivery Time,negative
+VAL-00133,Food Quality,Taste,negative
+VAL-00133,Order Accuracy,Missing Items,negative
+VAL-00134,Delivery,Delivery Time,negative
+VAL-00134,Order Accuracy,Missing Items,negative
+VAL-00135,Delivery,Delivery Time,negative
+VAL-00135,App Experience,Usability,negative
+VAL-00136,General Feedback,Overall Experience,negative
+VAL-00137,Order Accuracy,Missing Items,positive
+VAL-00138,Order Accuracy,Missing Items,positive
+VAL-00139,Order Accuracy,Missing Items,negative
+VAL-00139,App Experience,Usability,negative
+VAL-00139,Customer Support,Refunds,negative
+VAL-00140,Delivery,Delivery Time,negative
+VAL-00140,App Experience,Usability,negative
+VAL-00141,Order Accuracy,Missing Items,positive
+VAL-00141,App Experience,Usability,positive
+VAL-00142,Order Accuracy,Missing Items,negative
+VAL-00142,App Experience,Usability,negative
+VAL-00143,App Experience,Usability,positive
+VAL-00144,General Feedback,Overall Experience,negative
+VAL-00145,NONE,NONE,neutral
+VAL-00146,General Feedback,Overall Experience,negative
+VAL-00147,NONE,NONE,neutral
+VAL-00148,General Feedback,Overall Experience,negative
+VAL-00149,Delivery,Delivery Time,neutral
+VAL-00149,Food Quality,Taste,neutral
+VAL-00149,Order Accuracy,Missing Items,neutral
+VAL-00149,App Experience,Usability,neutral
+VAL-00150,Food Quality,Taste,negative
+VAL-00151,Order Accuracy,Missing Items,negative
+VAL-00152,Customer Support,Refunds,positive
+VAL-00153,Delivery,Delivery Time,neutral
+VAL-00153,App Experience,Usability,neutral
+VAL-00154,General Feedback,Overall Experience,negative
+VAL-00155,Food Quality,Taste,neutral
+VAL-00155,Order Accuracy,Missing Items,neutral
+VAL-00156,General Feedback,Overall Experience,positive
+VAL-00157,Order Accuracy,Missing Items,negative
+VAL-00158,App Experience,Usability,positive
+VAL-00159,Order Accuracy,Missing Items,positive
+VAL-00159,Customer Support,Refunds,positive
+VAL-00160,Delivery,Delivery Time,negative
+VAL-00160,App Experience,Usability,negative
+VAL-00161,Order Accuracy,Missing Items,positive
+VAL-00162,App Experience,Usability,negative
+VAL-00163,Order Accuracy,Missing Items,negative
+VAL-00163,App Experience,Usability,negative
+VAL-00164,App Experience,Usability,negative
+VAL-00165,General Feedback,Overall Experience,negative
+VAL-00166,Order Accuracy,Missing Items,negative
+VAL-00167,Order Accuracy,Missing Items,negative
+VAL-00168,Food Quality,Taste,negative
+VAL-00169,General Feedback,Overall Experience,negative
+VAL-00170,Delivery,Delivery Time,negative
+VAL-00170,Order Accuracy,Missing Items,negative
+VAL-00170,App Experience,Usability,negative
+VAL-00171,Food Quality,Taste,negative
+VAL-00171,App Experience,Usability,negative
+VAL-00172,Food Quality,Taste,positive
+VAL-00172,Order Accuracy,Missing Items,positive
+VAL-00172,App Experience,Usability,positive
+VAL-00173,Delivery,Delivery Time,negative
+VAL-00173,App Experience,Usability,negative
+VAL-00174,Delivery,Delivery Time,positive
+VAL-00174,App Experience,Usability,positive
+VAL-00175,App Experience,Usability,negative
+VAL-00176,Delivery,Delivery Time,negative
+VAL-00176,Food Quality,Taste,negative
+VAL-00177,Order Accuracy,Missing Items,negative
+VAL-00177,App Experience,Usability,negative
+VAL-00178,Delivery,Delivery Time,negative
+VAL-00178,Food Quality,Taste,negative
+VAL-00178,App Experience,Usability,negative
+VAL-00179,Delivery,Delivery Time,positive
+VAL-00179,App Experience,Usability,positive
+VAL-00180,Delivery,Delivery Time,negative
+VAL-00180,App Experience,Usability,negative
+VAL-00181,Delivery,Delivery Time,negative
+VAL-00181,Order Accuracy,Missing Items,negative
+VAL-00182,Delivery,Delivery Time,negative
+VAL-00182,Food Quality,Taste,negative
+VAL-00183,Delivery,Delivery Time,negative
+VAL-00183,Food Quality,Taste,negative
+VAL-00183,App Experience,Usability,negative
+VAL-00184,Delivery,Delivery Time,negative
+VAL-00184,Food Quality,Taste,negative
+VAL-00184,Order Accuracy,Missing Items,negative
+VAL-00184,App Experience,Usability,negative
+VAL-00185,Food Quality,Taste,negative
+VAL-00186,Order Accuracy,Missing Items,positive
+VAL-00186,App Experience,Usability,positive
+VAL-00187,Order Accuracy,Missing Items,negative
+VAL-00188,Customer Support,Refunds,negative
+VAL-00189,Food Quality,Taste,negative
+VAL-00189,Order Accuracy,Missing Items,negative
+VAL-00190,Order Accuracy,Missing Items,positive
+VAL-00191,Order Accuracy,Missing Items,neutral
+VAL-00191,App Experience,Usability,neutral
+VAL-00192,Order Accuracy,Missing Items,neutral
+VAL-00193,Food Quality,Taste,positive
+VAL-00193,Customer Support,Refunds,positive
+VAL-00194,Delivery,Delivery Time,negative
+VAL-00194,App Experience,Usability,negative
+VAL-00195,Order Accuracy,Missing Items,positive
+VAL-00195,App Experience,Usability,positive
+VAL-00196,Order Accuracy,Missing Items,positive
+VAL-00196,App Experience,Usability,positive
+VAL-00197,Delivery,Delivery Time,positive
+VAL-00197,App Experience,Usability,positive
+VAL-00198,Delivery,Delivery Time,positive
+VAL-00198,Order Accuracy,Missing Items,positive
+VAL-00198,App Experience,Usability,positive
+VAL-00199,Food Quality,Taste,negative
+VAL-00199,Order Accuracy,Missing Items,negative
+VAL-00200,Order Accuracy,Missing Items,negative
+VAL-00200,App Experience,Usability,negative
+VAL-00201,Order Accuracy,Missing Items,negative
+VAL-00202,Customer Support,Refunds,neutral
+VAL-00203,Order Accuracy,Missing Items,negative
+VAL-00204,Order Accuracy,Missing Items,negative
+VAL-00204,App Experience,Usability,negative
+VAL-00204,Customer Support,Refunds,negative
+VAL-00205,App Experience,Usability,positive
+VAL-00206,Order Accuracy,Missing Items,neutral
+VAL-00207,Delivery,Delivery Time,positive
+VAL-00207,Food Quality,Taste,positive
+VAL-00207,Order Accuracy,Missing Items,positive
+VAL-00208,Order Accuracy,Missing Items,positive
+VAL-00208,Customer Support,Refunds,positive
+VAL-00209,Delivery,Delivery Time,negative
+VAL-00209,Order Accuracy,Missing Items,negative
+VAL-00209,App Experience,Usability,negative
+VAL-00210,Order Accuracy,Missing Items,negative
+VAL-00210,Customer Support,Refunds,negative
+VAL-00211,Order Accuracy,Missing Items,negative
+VAL-00211,App Experience,Usability,negative
+VAL-00212,App Experience,Usability,negative
+VAL-00213,Delivery,Delivery Time,negative
+VAL-00213,Order Accuracy,Missing Items,negative
+VAL-00213,Customer Support,Refunds,negative
+VAL-00214,Order Accuracy,Missing Items,positive
+VAL-00214,App Experience,Usability,positive
+VAL-00215,Order Accuracy,Missing Items,negative
+VAL-00216,Food Quality,Taste,negative
+VAL-00216,Order Accuracy,Missing Items,negative
+VAL-00217,App Experience,Usability,negative
+VAL-00218,Order Accuracy,Missing Items,negative
+VAL-00219,Order Accuracy,Missing Items,negative
+VAL-00220,Order Accuracy,Missing Items,negative
+VAL-00221,Delivery,Delivery Time,neutral
+VAL-00221,Order Accuracy,Missing Items,neutral
+VAL-00222,Order Accuracy,Missing Items,negative
+VAL-00223,Order Accuracy,Missing Items,positive
+VAL-00224,Order Accuracy,Missing Items,neutral
+VAL-00224,App Experience,Usability,neutral
+VAL-00225,General Feedback,Overall Experience,negative
+VAL-00226,Delivery,Delivery Time,negative
+VAL-00226,Food Quality,Taste,negative
+VAL-00227,Delivery,Delivery Time,negative
+VAL-00227,Order Accuracy,Missing Items,negative
+VAL-00228,Food Quality,Taste,negative
+VAL-00229,Order Accuracy,Missing Items,negative
+VAL-00230,Order Accuracy,Missing Items,positive
+VAL-00230,App Experience,Usability,positive
+VAL-00230,Customer Support,Refunds,positive
+VAL-00231,Delivery,Delivery Time,negative
+VAL-00231,Food Quality,Taste,negative
+VAL-00232,Customer Support,Refunds,negative
+VAL-00233,Delivery,Delivery Time,neutral
+VAL-00233,App Experience,Usability,neutral
+VAL-00233,Customer Support,Refunds,neutral
+VAL-00234,Food Quality,Taste,neutral
+VAL-00234,Order Accuracy,Missing Items,neutral
+VAL-00235,General Feedback,Overall Experience,negative
+VAL-00236,App Experience,Usability,negative
+VAL-00237,Delivery,Delivery Time,negative
+VAL-00237,Order Accuracy,Missing Items,negative
+VAL-00238,Food Quality,Taste,neutral
+VAL-00239,Order Accuracy,Missing Items,neutral
+VAL-00239,Customer Support,Refunds,neutral
+VAL-00240,Order Accuracy,Missing Items,negative
+VAL-00240,Customer Support,Refunds,negative
+VAL-00241,Delivery,Delivery Time,negative
+VAL-00241,Order Accuracy,Missing Items,negative
+VAL-00241,App Experience,Usability,negative
+VAL-00242,Order Accuracy,Missing Items,negative
+VAL-00242,App Experience,Usability,negative
+VAL-00243,App Experience,Usability,negative
+VAL-00244,NONE,NONE,neutral
+VAL-00245,NONE,NONE,neutral
+VAL-00246,Order Accuracy,Missing Items,negative
+VAL-00247,Food Quality,Taste,negative
+VAL-00247,Order Accuracy,Missing Items,negative
+VAL-00248,App Experience,Usability,negative
+VAL-00249,Delivery,Delivery Time,negative
+VAL-00249,Food Quality,Taste,negative
+VAL-00250,General Feedback,Overall Experience,negative
+VAL-00251,General Feedback,Overall Experience,negative
+VAL-00252,Food Quality,Taste,negative
+VAL-00253,App Experience,Usability,positive
+VAL-00254,Delivery,Delivery Time,negative
+VAL-00254,App Experience,Usability,negative
+VAL-00255,Order Accuracy,Missing Items,negative
+VAL-00255,App Experience,Usability,negative
+VAL-00256,Delivery,Delivery Time,negative
+VAL-00256,Order Accuracy,Missing Items,negative
+VAL-00257,Delivery,Delivery Time,negative
+VAL-00258,General Feedback,Overall Experience,negative
+VAL-00259,Order Accuracy,Missing Items,positive
+VAL-00259,Customer Support,Refunds,positive
+VAL-00260,Delivery,Delivery Time,negative
+VAL-00260,App Experience,Usability,negative
+VAL-00261,Order Accuracy,Missing Items,positive
+VAL-00262,Order Accuracy,Missing Items,negative
+VAL-00263,Order Accuracy,Missing Items,negative
+VAL-00264,Order Accuracy,Missing Items,negative
+VAL-00265,Delivery,Delivery Time,negative
+VAL-00265,App Experience,Usability,negative
+VAL-00266,App Experience,Usability,negative
+VAL-00267,Delivery,Delivery Time,negative
+VAL-00267,App Experience,Usability,negative
+VAL-00268,Food Quality,Taste,neutral
+VAL-00268,Customer Support,Refunds,neutral
+VAL-00269,Food Quality,Taste,neutral
+VAL-00269,Order Accuracy,Missing Items,neutral
+VAL-00270,General Feedback,Overall Experience,positive
+VAL-00271,Order Accuracy,Missing Items,negative
+VAL-00271,Customer Support,Refunds,negative
+VAL-00272,Order Accuracy,Missing Items,negative
+VAL-00273,Order Accuracy,Missing Items,negative
+VAL-00274,App Experience,Usability,negative
+VAL-00275,Delivery,Delivery Time,negative
+VAL-00275,Food Quality,Taste,negative
+VAL-00275,App Experience,Usability,negative
+VAL-00276,Food Quality,Taste,negative
+VAL-00277,Order Accuracy,Missing Items,positive
+VAL-00278,Food Quality,Taste,positive
+VAL-00278,Order Accuracy,Missing Items,positive
+VAL-00278,App Experience,Usability,positive
+VAL-00279,Customer Support,Refunds,neutral
+VAL-00280,App Experience,Usability,positive
+VAL-00281,Order Accuracy,Missing Items,negative
+VAL-00281,Customer Support,Refunds,negative
+VAL-00282,App Experience,Usability,positive
+VAL-00282,Customer Support,Refunds,positive
+VAL-00283,Delivery,Delivery Time,negative
+VAL-00283,Order Accuracy,Missing Items,negative
+VAL-00284,Order Accuracy,Missing Items,positive
+VAL-00284,App Experience,Usability,positive
+VAL-00284,Customer Support,Refunds,positive
+VAL-00285,Delivery,Delivery Time,negative
+VAL-00285,Order Accuracy,Missing Items,negative
+VAL-00286,Order Accuracy,Missing Items,negative
+VAL-00287,General Feedback,Overall Experience,neutral
+VAL-00288,General Feedback,Overall Experience,neutral
+VAL-00289,Delivery,Delivery Time,negative
+VAL-00289,Food Quality,Taste,negative
+VAL-00289,Order Accuracy,Missing Items,negative
+VAL-00290,Delivery,Delivery Time,negative
+VAL-00291,Delivery,Delivery Time,negative
+VAL-00291,Order Accuracy,Missing Items,negative
+VAL-00291,App Experience,Usability,negative
+VAL-00292,Delivery,Delivery Time,positive
+VAL-00292,Order Accuracy,Missing Items,positive
+VAL-00293,App Experience,Usability,positive
+VAL-00294,Food Quality,Taste,negative
+VAL-00294,Customer Support,Refunds,negative
+VAL-00295,Food Quality,Taste,negative
+VAL-00296,General Feedback,Overall Experience,positive
+VAL-00297,Order Accuracy,Missing Items,negative
+VAL-00297,Customer Support,Refunds,negative
+VAL-00298,App Experience,Usability,positive
+VAL-00298,Customer Support,Refunds,positive
+VAL-00299,Food Quality,Taste,neutral
+VAL-00299,App Experience,Usability,neutral
+VAL-00299,Customer Support,Refunds,neutral
+VAL-00300,Delivery,Delivery Time,negative
+VAL-00300,Food Quality,Taste,negative
+VAL-00300,App Experience,Usability,negative

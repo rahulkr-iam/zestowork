@@ -1,0 +1,2 @@
+cd "C:\Users\Rahul Kumar\Downloads\candidate_pack\zesto-review-insights"
+Add-Content .gitignore "`n.env`nmy_labels.csv`ndb.sqlite3`n__pycache__/`n*.pyc"
